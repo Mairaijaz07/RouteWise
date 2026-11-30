@@ -194,7 +194,7 @@ The integrated application can also be demonstrated through its menu by register
 |---|---|
 | Member A | Customer, Parcel, Hash Table, BST and AVL Trees |
 | Member B | Delivery Queue, Urgent Heap, Delivery History and Graph |
-| Member C | [Add assigned modules and responsibilities] |
+
 
 ## Project Restrictions
 
